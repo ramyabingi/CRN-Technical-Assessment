@@ -1,0 +1,19 @@
+2026-06-20 15:27:24.988 +05:30 [INF] User profile is available. Using 'C:\Users\USER\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-20 15:27:25.772 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44358/swagger/index.html - null null
+2026-06-20 15:27:26.608 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-20 15:27:26.609 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44358/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-20 15:27:26.614 +05:30 [INF] Hosting environment: Development
+2026-06-20 15:27:26.614 +05:30 [INF] Content root path: D:\RamyaApicore\ProductManagementAPI\ProductManagementAPI
+2026-06-20 15:27:26.629 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44358/_vs/browserLink - null null
+2026-06-20 15:27:26.634 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44358/swagger/index.html - 200 null text/html;charset=utf-8 931.3522ms
+2026-06-20 15:27:26.635 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44358/_framework/aspnetcore-browser-refresh.js - 200 16525 application/javascript; charset=utf-8 25.9887ms
+2026-06-20 15:27:26.751 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44358/_vs/browserLink - 200 null text/javascript; charset=UTF-8 121.6947ms
+2026-06-20 15:27:26.826 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44358/swagger/v1/swagger.json - null null
+2026-06-20 15:27:26.849 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44358/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 23.091ms
+2026-06-20 15:28:04.923 +05:30 [INF] Request starting HTTP/2 POST https://localhost:44358/api/v1/Products - application/json 42
+2026-06-20 15:28:04.990 +05:30 [INF] CORS policy execution successful.
+2026-06-20 15:28:08.720 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2026-06-20 15:28:08.729 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-20 15:28:08.735 +05:30 [INF] Request finished HTTP/2 POST https://localhost:44358/api/v1/Products - 401 null null 3819.2432ms
